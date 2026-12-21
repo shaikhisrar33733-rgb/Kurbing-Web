@@ -382,7 +382,7 @@ p {
 
 .hero-section {
   position: relative;
-  background-image: url('../assets/images/rsw_2560h_1509-2048x1207.webp');
+  background-image: url('../assets/images/landscaping-curbing.jpg');
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -527,32 +527,27 @@ p {
 }
 
 .about-collage {
-  position: relative;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 460px;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .about-img-main {
-  width: 72%;
-  border-radius: 8px;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
-  object-fit: cover;
-  aspect-ratio: 3 / 4;
-  margin-right: auto;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .about-img-overlay {
-  position: absolute;
-  right: 0;
-  bottom: 20px;
-  width: 56%;
-  border-radius: 8px;
-  border: 6px solid #ffffff;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.16);
+  position: relative;
+  z-index: 2;
+  width: 70%;
+  max-width: 70%;
+  height: 300px;
   object-fit: cover;
-  aspect-ratio: 4 / 3;
+  object-position: center center;
+  margin: -215px 0 0 auto;
+  display: block;
 }
 
 .about-content h2 {
@@ -1341,8 +1336,9 @@ p {
     padding: 30px 20px;
   }
 
-  .about-collage {
-    min-height: 320px;
+  .about-img-overlay {
+    margin-top: -120px;
+    height: 220px;
   }
 
   .why-grid,
