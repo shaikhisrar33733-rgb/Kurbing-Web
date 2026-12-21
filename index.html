@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurbing</title>
+  <link rel="icon" type="image/png" href="assets/images/cropped-Kurbing-Landscape-Curbing-Logo-80x51.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. Transparent Two-Tier Header -->
+  <header id="masthead" class="site-header">
+    <div class="header-top-bar">
+      <div class="header-top-inner">
+        <span class="header-top-phone">(772) 285-7557</span>
+        <span class="header-top-location">Fort Pierce, Florida, United States</span>
+        <div class="header-top-socials">
+          <a href="#" aria-label="Facebook">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a3.999 3.999 0 1 1 0-7.998 3.999 3.999 0 0 1 0 7.998zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="Linkedin">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main-bar">
+      <a href="index.html" class="site-logo" rel="home">
+        <img
+          src="assets/images/cropped-Kurbing-Landscape-Curbing-Logo-80x51.png"
+          srcset="assets/images/cropped-Kurbing-Landscape-Curbing-Logo-80x51.png 80w, assets/images/cropped-Kurbing-Landscape-Curbing-Logo-300x190.png 300w"
+          sizes="(max-width: 80px) 100vw, 80px"
+          alt="Kurbing"
+          width="80"
+          height="51"
+        />
+      </a>
+
+      <nav id="primary-site-navigation-desktop" class="desktop-nav" aria-label="Site Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta-wrap">
+        <a href="#" class="header-cta-btn">BOOK A CALL</a>
+      </div>
+
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="mobile-menu-toggle"
+        aria-label="Main menu toggle"
+        aria-expanded="false"
+        onclick="if(window.toggleKurbingMenu)window.toggleKurbingMenu(event)"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close menu">&times;</button>
+    <ul class="mobile-drawer-nav">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact-us.html">Contact Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+    <div class="mobile-drawer-cta">
+      <a href="#" class="header-cta-btn">BOOK A CALL</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 2. Hero Section -->
+    <section class="hero-section">
+      <div class="hero-inner">
+        <h1 class="hero-title">Transform Your Landscape with Decorative Concrete Curbing</h1>
+        <h6 class="hero-subtitle">Custom Designs. Lasting Durability. Beautiful Outdoor Spaces.</h6>
+        <a href="#" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+          (772) 285-7557
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Quick Curbing Estimate Card -->
+    <section class="estimate-card-section">
+      <div class="estimate-card">
+        <div class="estimate-card-headings">
+          <h6 class="eyebrow">Quick Curbing Estimate</h6>
+          <h3>Request a Free Estimate</h3>
+        </div>
+        <div class="srfm-form-container srfm-form-container-1763">
+          <form id="srfm-form-1763" class="srfm-inline-form">
+            <div class="srfm-field-group">
+              <input id="srfm-quick-name" name="full_name" type="text" class="srfm-input" placeholder="Enter Full Name *" aria-label="Enter Full Name" required />
+            </div>
+            <div class="srfm-field-group">
+              <input id="srfm-quick-phone" name="phone_number" type="tel" class="srfm-input" placeholder="Phone Number *" aria-label="Phone Number" required />
+            </div>
+            <button type="submit" id="srfm-submit-btn" class="srfm-submit-btn">SEND</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Company Section -->
+    <section class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-collage reveal-on-scroll">
+            <img
+              src="assets/images/rsw_1280h_1707.webp"
+              alt="Decorative concrete landscape curbing walkway"
+              class="about-img-main"
+            />
+            <img
+              src="assets/images/rsw_2560h_1920-1536x1152.webp"
+              alt="Custom concrete curbing around residential garden bed"
+              class="about-img-overlay"
+            />
+          </div>
+
+          <div class="about-content">
+            <h6 class="eyebrow">About Company</h6>
+            <h2>Beautiful Landscapes with Decorative Concrete Curbing</h2>
+            <p>Kurbing.com specializes in decorative concrete landscape curbing that enhances the beauty and organization of outdoor spaces. Our custom edging solutions create a clean, polished finish for gardens, lawns, and landscape beds.</p>
+            <p>With a variety of patterns, colors, and decorative finishes, we help homeowners achieve a look that complements their property’s style. Our focus is on quality, durability, and lasting curb appeal.</p>
+            <div class="about-badge">
+              <span class="about-badge-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 4.86L19.8 7.6l-3.9 3.8.92 5.38L12 14.24l-4.82 2.54.92-5.38-3.9-3.8 5.4-.74L12 2z"/></svg>
+              </span>
+              <span>Quality &amp; Durability</span>
+            </div>
+            <div>
+              <a href="#" class="btn-primary">LEARN MORE</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Stats Bar (Overlapping Dark Section) -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-box stat-box--green">
+          <h3>20+</h3>
+          <p>Years of experience</p>
+        </div>
+        <div class="stat-box stat-box--white">
+          <h3>15K+</h3>
+          <p>Satisfied Customers</p>
+        </div>
+        <div class="stat-box stat-box--dark">
+          <h3>15K+</h3>
+          <p>Projects Completed</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 & 7. Our Services & Additional Services (Dark Charcoal Section) -->
+    <section class="dark-services-wrapper">
+      <div class="container">
+        <!-- 6. Our Services -->
+        <div class="section-header-center">
+          <h6 class="eyebrow">Our Services</h6>
+          <h2>Decorative Concrete Curbing for Beautiful Landscapes</h2>
+        </div>
+
+        <div class="services-cards-grid">
+          <article class="service-card reveal-on-scroll">
+            <img src="assets/images/concrete-curbing-port-st-lucie.jpg" alt="Decorative Landscape Curbing" class="service-card-img" />
+            <div class="service-card-body">
+              <h6>Decorative Landscape Curbing</h6>
+              <p>Enhance your garden beds and lawn edges with decorative concrete borders designed to create a clean, attractive finish.</p>
+              <a href="#" class="service-read-more">Read More</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal-on-scroll">
+            <img src="assets/images/landscaping-port-st-lucie.jpg" alt="Custom Curbing Designs" class="service-card-img" />
+            <div class="service-card-body">
+              <h6>Custom Curbing Designs</h6>
+              <p>Choose from a variety of patterns, colors, and decorative finishes to complement your landscape and property style.</p>
+              <a href="#" class="service-read-more">Read More</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal-on-scroll">
+            <img src="assets/images/rsw_2560h_1920-1536x1152.webp" alt="Durable Concrete Edging" class="service-card-img" />
+            <div class="service-card-body">
+              <h6>Durable Concrete Edging</h6>
+              <p>Create defined landscape borders with durable concrete curbing that adds structure and lasting visual appeal to your outdoor spaces.</p>
+              <a href="#" class="service-read-more">Read More</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 7. Additional Services -->
+        <div class="additional-services-grid">
+          <div class="additional-services-content">
+            <h6 class="eyebrow">Additional Services</h6>
+            <h2>Why Choose Our Decorative Curbing?</h2>
+            <p>Enhance your outdoor spaces with decorative concrete curbing that combines style, durability, and functionality. Our range of patterns, colors, and finishes helps create beautiful, well-defined landscape borders that complement your property.</p>
+            <ul class="additional-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-3H7v-3h4v-3l5 4.5-5 4.5z"/></svg>
+                <span>Custom Designs &amp; Patterns</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-3H7v-3h4v-3l5 4.5-5 4.5z"/></svg>
+                <span>Multiple Color Options</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-3H7v-3h4v-3l5 4.5-5 4.5z"/></svg>
+                <span>Durable Concrete Edging</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-3H7v-3h4v-3l5 4.5-5 4.5z"/></svg>
+                <span>Clean Landscape Borders</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-3H7v-3h4v-3l5 4.5-5 4.5z"/></svg>
+                <span>Enhanced Curb Appeal</span>
+              </li>
+            </ul>
+            <a href="#" class="btn-primary">KNOW MORE</a>
+          </div>
+
+          <div class="additional-services-media reveal-on-scroll">
+            <img src="assets/images/WhatsApp-Image-2026-10-14-at-7.02.19-PM-1.jpeg" alt="Home front yard with decorative concrete curbing" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Why Choose Us Section -->
+    <section class="why-choose-section">
+      <div class="container">
+        <div class="section-header-center">
+          <h6 class="eyebrow">Why Choose Us</h6>
+          <h2>Six Reasons to Choose Our Decorative Curbing</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.5 9.74-7 11-3.5-1.26-7-6-7-11V6l7-4z"/></svg>
+            </span>
+            <h6>Quality Material</h6>
+            <p>We use quality materials to create attractive and durable decorative concrete landscape borders.</p>
+          </div>
+
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z"/></svg>
+            </span>
+            <h6>Custom Designs</h6>
+            <p>Choose from decorative patterns and colors that complement your outdoor spaces.</p>
+          </div>
+
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+            </span>
+            <h6>Professional Installation</h6>
+            <p>Get clean, well-defined landscape edging that enhances the appearance of your property.</p>
+          </div>
+
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+            </span>
+            <h6>Lasting Durability</h6>
+            <p>Enjoy concrete curbing designed to provide long-lasting structure and visual appeal.</p>
+          </div>
+
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </span>
+            <h6>Personalized Service</h6>
+            <p>We help you find curbing styles and finishes that suit your landscape needs.</p>
+          </div>
+
+          <div class="why-card">
+            <span class="why-card-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            </span>
+            <h6>Enhanced Curb Appeal</h6>
+            <p>Give your lawn, garden beds, and outdoor areas a neat and polished finish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Customer Satisfaction & Google Reviews Carousel -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="reviews-header">
+          <h5>We Are Committed to Quality and Customer Satisfaction</h5>
+          <p>Beautiful Landscapes. Quality Curbing. Reliable Service.</p>
+        </div>
+
+        <div class="grw-summary-bar">
+          <div class="grw-summary-left">
+            <span class="grw-google-wordmark" aria-label="Google">
+              <span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span>
+            </span>
+            <span class="grw-top-rated">TOP RATED</span>
+            <span class="grw-rating-score">4.8</span>
+            <span class="grw-stars" aria-label="5 out of 5 stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </span>
+            <span class="grw-review-count">42 reviews</span>
+          </div>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJeVZ9kOcf3IgRt4zyRSGh7qY" target="_blank" rel="noopener noreferrer" class="grw-review-btn">
+            review us on
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/></svg>
+          </a>
+        </div>
+
+        <div class="grw-carousel-wrapper">
+          <button type="button" id="grw-prev-btn" class="grw-nav-btn grw-nav-btn--prev" aria-label="Previous">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" id="grw-next-btn" class="grw-nav-btn grw-nav-btn--next" aria-label="Next">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="grw-carousel-viewport">
+            <div id="grw-carousel-track" class="grw-carousel-track">
+              <!-- Review 1 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">The team did a fantastic job installing permanent lawn edging around the front of my home; the final result looks excellent, and Frank was a pleasure to work with—truly professional, courteous and affable throughout the process. We are now hiring them to do the back of the house around the lanai.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_5a8ade24a6f041bc639f6cbdf4a0821a.jpg" alt="Stan Lightell" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/111662925897586914243/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Stan Lightell</a>
+                    <span class="grw-author-date">2 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 2 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="4 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Nice work. A little sloppy with the finish up. Left cement on the white stones and in the beds. Nothing I can’t clean up with a brick hammer but should I have to?</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_ed663b51ba038c79b7aeda92e049d80f.jpg" alt="Tom" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/102416840587566453998/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Tom</a>
+                    <span class="grw-author-date">3 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 3 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Frank, Patricia, Manny and the team did yet another fabulous job for us with wonderful customer service as always! Highly recommend 🌟</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_2c909d5c7b23455c9f25e7f0b85e13d4.jpg" alt="Gina DeFiore" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/103414203874098290705/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Gina DeFiore</a>
+                    <span class="grw-author-date">3 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 4 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">This is the second time I an using this wonderful company. My neighbor is as happy as I am with the end results. I depend on Frank to consult me on the product and design. We love Frank. He is a true talented, professional.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_2a03ea8320651a0b83b2828a97cd15ef.jpg" alt="Amelia Ferrari" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/113753424076284873987/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Amelia Ferrari</a>
+                    <span class="grw-author-date">4 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 5 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Frank Hernandez came out and measured the Kurbing that I wanted. He was courteous he was professional and he was a New Yorker. What more could you ask for. They just finished the job today and the installers were as professional as Frank was. They did a fantastic job which came out better than I had expected it to. This was a great experience.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_2cc79842a920271d72754653ee1d2f89.jpg" alt="Michael Dolitsky" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/112887065863971307037/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Michael Dolitsky</a>
+                    <span class="grw-author-date">5 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 6 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Frank the salesman for kurbing Is a fantastic and very patient salesman. He was so patient with my wife with the color matching and explaining everything to us from start to finish. And being patient with my wife for picking out the design stamp was phenomenal. I would highly recommend Frank and kurbing  to do anyone’s curbing around their gardens or driveways. The guys that he sent over was super pleasant and very very neat. Thank you again</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_4d4b221b1764e4324b100babcb886c49.jpg" alt="Robert Beck" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/116543586854958329360/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Robert Beck</a>
+                    <span class="grw-author-date">5 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 7 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Spectacular workmanship. Worked directly with Frank to get this project started, and he along with Patricia, did a phenomenal job helping me to set up the curbing work with my HOA. Very affordable price and gave a Veterans discount. His team did an amazing job! They were courteous, hardworking and true craftsman. Should be your number 1 go to for curbing landscape.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_7bd983f96f7713b3681b47bf9e3ba3d1.jpg" alt="Torch Reviews" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/100352098087578994360/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Torch Reviews</a>
+                    <span class="grw-author-date">6 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 8 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Great experience from start to finish. Patricia helped me set up my free estimate- a very pleasant person. Frank came to my home and helped us to decide on what we could have done. He was very professional and informed us of every aspect of the procedure. Admin came out with a terrific crew to do the work. He was extremely helpful and put up with my micro-management. The job was even better than I imagined. And they sealed it for me too. I highly recommend this business. They did a fabulous job for my next door neighbors as well! You won't be disappointed. The kurbing itself looks so elegant and really accentuates my landscaping. So much easier to trim and keeps the landscape rocks in place. Looks expensive but is definitely not. I don't regret my decision. In fact, I an going to have more put in.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_b2699e1f96acb53ffa12cd15a6dc8218.jpg" alt="Signe Goodnough" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/113821793761490511480/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Signe Goodnough</a>
+                    <span class="grw-author-date">9 months ago</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 9 -->
+              <article class="grw-card">
+                <div class="grw-stars" aria-label="5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <p class="grw-text is-clamped">Frank was very helpful, friendly, and knowledgeable. I love the color and pattern. Easy to communicate via text if I needed anything/had questions. Provided all HOA paperwork for me. The crew arrived early to start. Edmund (I think I have the name right) was polite and confirmed my choices/answered my questions on the day of install. They said the grass will grow back around where the extra was cut out. I’ll give it a few months before worrying. But I think this completely elevates my house. I love it.</p>
+                <button type="button" class="grw-read-more-btn">read more</button>
+                <div class="grw-card-head">
+                  <img src="assets/images/reviews/ChIJeVZ9kOcf3IgRt4zyRSGh7qY_0f54001aa7f569bd4c353ec6040d05e2.jpg" alt="Claire" class="grw-avatar" width="44" height="44" />
+                  <div class="grw-author-info">
+                    <a href="https://www.google.com/maps/contrib/113953260683775061777/reviews" target="_blank" rel="noopener noreferrer" class="grw-author-name">Claire</a>
+                    <span class="grw-author-date">10 months ago</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="grw-controls">
+            <div id="grw-dots" class="grw-dots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Tablet-Only Section (Visible ONLY at 767px - 1024px) -->
+    <section class="tablet-only-section">
+      <div class="container">
+        <div class="tablet-only-header">
+          <h6 class="eyebrow">Ready to Transform Your Landscape?</h6>
+          <h2>Beautiful Decorative Concrete Curbing for Your Property</h2>
+        </div>
+
+        <div class="tablet-only-grid">
+          <div class="tablet-office-card">
+            <h6 class="eyebrow">Offices</h6>
+            <h3>Head Office</h3>
+            <p>Cras ultricies ligula sed magna dictum porta. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae.</p>
+            <div class="tablet-office-details">
+              <span>Fort Pierce, Florida, USA</span>
+              <span>Phone: (772) 285-7557</span>
+              <span>Email: Kurbing.com.</span>
+            </div>
+          </div>
+
+          <div class="tablet-estimate-card">
+            <h6 class="eyebrow">Free Estimate</h6>
+            <h3>Get Your Free Estimate</h3>
+            <div class="srfm-form-container srfm-form-container-1762">
+              <form id="srfm-form-1762-tablet" class="tablet-form-stack">
+                <div class="srfm-field-group">
+                  <label for="tablet-name">Enter your full name <span class="req">*</span></label>
+                  <input id="tablet-name" name="full_name" type="text" class="srfm-input" required />
+                </div>
+                <div class="srfm-field-group">
+                  <label for="tablet-phone">Phone number <span class="req">*</span></label>
+                  <input id="tablet-phone" name="phone_number" type="tel" class="srfm-input" required />
+                </div>
+                <div class="srfm-field-group">
+                  <label for="tablet-email">Your email <span class="req">*</span></label>
+                  <input id="tablet-email" name="email" type="email" class="srfm-input" required />
+                </div>
+                <div class="srfm-field-group">
+                  <label for="tablet-service">Service Description <span class="req">*</span></label>
+                  <input id="tablet-service" name="service_description" type="text" class="srfm-input" required />
+                </div>
+                <div class="srfm-field-group">
+                  <label for="tablet-message">Message</label>
+                  <textarea id="tablet-message" name="message" class="srfm-textarea"></textarea>
+                </div>
+                <button type="submit" class="srfm-submit-btn">GET A FREE QUOTE</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer (#colophon) -->
+  <footer id="colophon" class="site-footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h5>About</h5>
+            <p>We are committed to providing quality products and reliable service, with a focus on customer satisfaction, transparency, and long-term relationships.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Facebook">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z"/></svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a3.999 3.999 0 1 1 0-7.998 3.999 3.999 0 0 1 0 7.998zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              </a>
+              <a href="#" aria-label="Linkedin">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h2>Quick Links</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact-us.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h2>Our Service</h2>
+            <ul class="footer-links">
+              <li><a href="services.html">Decorative Concrete Curbing</a></li>
+              <li><a href="services.html">Custom Color &amp; Stamping</a></li>
+              <li><a href="services.html">Residential Curbing</a></li>
+              <li><a href="services.html">Colored Concrete Curbing</a></li>
+              <li><a href="services.html">Driveaway Edging</a></li>
+              <li><a href="services.html">Garden and Flower Bed-borders</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Free Estimate</h5>
+            <p>Call Us: (772) 285-7557 or toll-free 1-877-357-1918</p>
+            <p>Quality products, reliable service, and competitive prices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Kurbing</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
