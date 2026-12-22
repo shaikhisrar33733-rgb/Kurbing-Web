@@ -1172,7 +1172,7 @@ p {
 
 .footer-col h5,
 .footer-col h2 {
-  color: #ffffff;
+  color: var(--ast-global-color-0);
   font-size: 21px;
   line-height: 1.25;
   margin-bottom: 22px;
