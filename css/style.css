@@ -1396,6 +1396,7 @@ p {
 
 .about-intro-photo-section img {
   width: 100%;
+  height: auto;
   border-radius: 0;
   display: block;
 }
@@ -1427,6 +1428,9 @@ p {
 
 /* Our History / Our Commitment */
 .about-history-section {
+  display: block;
+  visibility: visible;
+  opacity: 1;
   position: relative;
   background-color: #222222;
   color: #ffffff;
