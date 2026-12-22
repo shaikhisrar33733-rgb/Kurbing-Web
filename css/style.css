@@ -1848,12 +1848,12 @@ p {
 
 .gallery-showcase-section {
   background-color: #ffffff;
-  padding: 60px 0 40px;
+  padding: 50px 0 0;
 }
 
 .gallery-section-header {
   text-align: center;
-  margin-bottom: 36px;
+  margin-bottom: 24px;
 }
 
 .gallery-eyebrow {
@@ -1862,11 +1862,11 @@ p {
   font-weight: 700;
   line-height: 1.25;
   color: var(--ast-global-color-2);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .gallery-section-header h2 {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .gallery-section-header p {
@@ -1876,83 +1876,52 @@ p {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
 .gallery-grid img {
   width: 100%;
-  height: 255px;
-  object-fit: contain;
-  display: block;
-}
-
-.gallery-uniform-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.gallery-item-box {
-  width: 100%;
-  min-width: 0;
   height: 242px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.gallery-item-box img {
-  width: 100%;
-  height: 100%;
   object-fit: contain;
   object-position: center center;
   display: block;
 }
 
-.gallery-empty-section {
-  background-color: #ffffff;
-  padding: 50px 0 20px;
+.gallery-showcase-section .gallery-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1330 / 1024;
+  object-fit: contain;
+  object-position: center center;
 }
 
-.gallery-empty-grid {
-  min-height: 200px;
+.gallery-empty-section {
+  background-color: #ffffff;
+  padding: 50px 0 0;
+}
+
+.gallery-empty-section:last-of-type {
+  padding-bottom: 60px;
 }
 
 @media (max-width: 1024px) {
   .gallery-hero-section {
     padding: 150px 0;
   }
-}
 
-@media (max-width: 921px) {
-  .gallery-uniform-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .gallery-item-box {
-    height: 251px;
+  .gallery-empty-section .gallery-grid img {
+    height: 160px;
   }
 }
 
-@media (max-width: 544px) {
+@media (max-width: 767px) {
   .gallery-grid {
     grid-template-columns: 1fr;
   }
 
-  .gallery-grid img {
-    height: auto;
-  }
-
-  .gallery-item-box {
+  .gallery-empty-section .gallery-grid img {
     height: 217px;
-  }
-
-  .gallery-item-box img {
-    height: 100%;
-  }
-
-  .gallery-empty-grid {
-    min-height: 120px;
   }
 }
 
