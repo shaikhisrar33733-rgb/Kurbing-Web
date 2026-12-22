@@ -1911,6 +1911,17 @@ p {
   object-fit: contain;
   object-position: center center;
   display: block;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.gallery-zoom-box--patterns img {
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.gallery-empty-section .gallery-grid.gallery-landscape-grid .gallery-landscape-box.gallery-landscape-box--cover img {
+  object-fit: cover;
 }
 
 .gallery-finishes-grid {
@@ -1941,6 +1952,18 @@ p {
   overflow: hidden;
 }
 
+.gallery-empty-section .gallery-grid.gallery-borders-grid .gallery-zoom-box.gallery-zoom-box--landscape-pair {
+  aspect-ratio: 1536 / 718;
+  align-self: center;
+}
+
+.gallery-empty-section .gallery-grid.gallery-borders-grid .gallery-zoom-box.gallery-zoom-box--landscape-pair img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
 .gallery-empty-section .gallery-grid.gallery-borders-grid .gallery-zoom-box img {
   width: 100%;
   height: 100%;
@@ -1958,6 +1981,19 @@ p {
   will-change: transform;
 }
 
+.gallery-empty-section .gallery-grid.gallery-finishes-grid .gallery-zoom-box.gallery-zoom-box--finishes-row2 {
+  aspect-ratio: 1536 / 747;
+  overflow: hidden;
+  width: 100%;
+}
+
+.gallery-empty-section .gallery-grid.gallery-finishes-grid .gallery-zoom-box.gallery-zoom-box--finishes-row2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
 .gallery-zoom-box {
   overflow: hidden;
   width: 100%;
@@ -1968,7 +2004,9 @@ p {
     transform: scale(1.08);
   }
 
-  .gallery-borders-grid .gallery-zoom-box:hover img {
+  .gallery-borders-grid .gallery-zoom-box:hover img,
+  .gallery-landscape-grid .gallery-landscape-box:hover img,
+  .gallery-zoom-box--patterns:hover img {
     transform: scale(1.1);
   }
 }
