@@ -1896,6 +1896,83 @@ p {
   object-position: center center;
 }
 
+.gallery-landscape-box {
+  width: 100%;
+  height: 242px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gallery-empty-section .gallery-grid.gallery-landscape-grid .gallery-landscape-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+}
+
+.gallery-finishes-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 20px;
+  align-items: start;
+}
+
+.gallery-borders-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  column-gap: 15px;
+  row-gap: 15px;
+}
+
+.gallery-empty-section .gallery-grid.gallery-borders-grid .gallery-zoom-box {
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.gallery-empty-section .gallery-grid.gallery-borders-grid .gallery-zoom-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  transition: transform 0.3s ease;
+}
+
+.gallery-empty-section .gallery-grid.gallery-finishes-grid .gallery-zoom-box img {
+  width: 100%;
+  height: auto;
+  object-fit: initial;
+  display: block;
+  transition: transform 0.4s ease;
+  will-change: transform;
+}
+
+.gallery-zoom-box {
+  overflow: hidden;
+  width: 100%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery-zoom-box:hover img {
+    transform: scale(1.08);
+  }
+
+  .gallery-borders-grid .gallery-zoom-box:hover img {
+    transform: scale(1.1);
+  }
+}
+
 .gallery-empty-section {
   background-color: #ffffff;
   padding: 50px 0 0;
@@ -1913,6 +1990,22 @@ p {
   .gallery-empty-section .gallery-grid img {
     height: 160px;
   }
+
+  .gallery-landscape-box {
+    height: 145px;
+  }
+
+  .gallery-finishes-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  .gallery-borders-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 15px;
+    row-gap: 15px;
+  }
 }
 
 @media (max-width: 767px) {
@@ -1922,6 +2015,20 @@ p {
 
   .gallery-empty-section .gallery-grid img {
     height: 217px;
+  }
+
+  .gallery-landscape-box {
+    height: 217px;
+  }
+
+  .gallery-finishes-grid {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .gallery-borders-grid {
+    grid-template-columns: 1fr;
+    row-gap: 15px;
   }
 }
 
